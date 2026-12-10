@@ -1,0 +1,33 @@
+- navigation:
+  - text: Marcapáginas
+  - link "Dashboard":
+    - /url: "#inicio"
+  - link "Tablero":
+    - /url: "#tablero"
+  - link "Pedidos":
+    - /url: "#pedidos"
+  - link "Inventario":
+    - /url: "#inventario"
+  - link "Ventas":
+    - /url: "#ventas"
+  - link "Auditoría":
+    - /url: "#auditoria"
+  - text: Admin
+  - button "Salir"
+- banner:
+  - heading "Ventas" [level=1]
+- main:
+  - text: Ingresos
+  - heading "$12.50" [level=2]
+  - text: Pedidos pagados
+  - heading "1" [level=2]
+  - heading "Libros vendidos" [level=3]
+  - table:
+    - rowgroup:
+      - row "Libro Unidades":
+        - columnheader "Libro"
+        - columnheader "Unidades"
+      - row "Cumandá 1":
+        - cell "Cumandá"
+        - cell "1"
+- status: Pedido actualizado

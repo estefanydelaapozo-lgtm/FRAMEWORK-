@@ -1,0 +1,27 @@
+- navigation:
+  - text: Marcapáginas
+  - link "Dashboard":
+    - /url: "#inicio"
+  - link "Catálogo":
+    - /url: "#catalogo"
+  - link "Carrito":
+    - /url: "#carrito"
+  - link "Tablero":
+    - /url: "#tablero"
+  - link "Pedidos":
+    - /url: "#pedidos"
+  - text: Cliente
+  - button "Salir"
+- banner:
+  - heading "Tablero" [level=1]
+- main:
+  - heading "Por pagar (0)" [level=3]
+  - heading "Pagados (1)" [level=3]
+  - text: "Pedido #1 Cliente, 00:44"
+  - paragraph: 1 × Cumandá
+  - text: $12.50
+  - button "Cancelar"
+  - heading "Empacando (0)" [level=3]
+  - heading "En camino (0)" [level=3]
+  - heading "Entregados (0)" [level=3]
+- status: Pedido actualizado

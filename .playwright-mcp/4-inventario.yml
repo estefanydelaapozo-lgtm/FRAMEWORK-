@@ -1,0 +1,76 @@
+- navigation:
+  - text: Marcapáginas
+  - link "Dashboard":
+    - /url: "#inicio"
+  - link "Tablero":
+    - /url: "#tablero"
+  - link "Pedidos":
+    - /url: "#pedidos"
+  - link "Inventario":
+    - /url: "#inventario"
+  - link "Ventas":
+    - /url: "#ventas"
+  - link "Auditoría":
+    - /url: "#auditoria"
+  - text: Admin
+  - button "Salir"
+- banner:
+  - heading "Inventario" [level=1]
+- main:
+  - heading "Nuevo libro" [level=3]
+  - textbox "Título"
+  - textbox "Autor"
+  - spinbutton "Precio"
+  - spinbutton "Stock"
+  - button "Guardar libro"
+  - table:
+    - rowgroup:
+      - row "Título Autor Precio Stock":
+        - columnheader "Título"
+        - columnheader "Autor"
+        - columnheader "Precio"
+        - columnheader "Stock"
+        - columnheader
+      - row "Cumandá Juan León Mera $12.50 9 Reponer 5":
+        - cell "Cumandá"
+        - cell "Juan León Mera"
+        - cell "$12.50"
+        - cell "9"
+        - cell "Reponer 5":
+          - button "Reponer 5"
+      - row "Don Quijote de la Mancha Miguel de Cervantes $22.00 8 Reponer 5":
+        - cell "Don Quijote de la Mancha"
+        - cell "Miguel de Cervantes"
+        - cell "$22.00"
+        - cell "8"
+        - cell "Reponer 5":
+          - button "Reponer 5"
+      - row "María Jorge Isaacs $10.00 12 Reponer 5":
+        - cell "María"
+        - cell "Jorge Isaacs"
+        - cell "$10.00"
+        - cell "12"
+        - cell "Reponer 5":
+          - button "Reponer 5"
+      - row "A la Costa Luis A. Martínez $11.00 6 Reponer 5":
+        - cell "A la Costa"
+        - cell "Luis A. Martínez"
+        - cell "$11.00"
+        - cell "6"
+        - cell "Reponer 5":
+          - button "Reponer 5"
+      - row "La Emancipada Miguel Riofrío $9.00 15 Reponer 5":
+        - cell "La Emancipada"
+        - cell "Miguel Riofrío"
+        - cell "$9.00"
+        - cell "15"
+        - cell "Reponer 5":
+          - button "Reponer 5"
+      - row "Orgullo y prejuicio Jane Austen $14.00 3 Reponer 5":
+        - cell "Orgullo y prejuicio"
+        - cell "Jane Austen"
+        - cell "$14.00"
+        - cell "3"
+        - cell "Reponer 5":
+          - button "Reponer 5"
+- status: Pedido actualizado

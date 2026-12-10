@@ -1,0 +1,24 @@
+- navigation:
+  - text: Marcapáginas
+  - link "Dashboard":
+    - /url: "#inicio"
+  - link "Tablero":
+    - /url: "#tablero"
+  - link "Pedidos":
+    - /url: "#pedidos"
+  - link "Inventario":
+    - /url: "#inventario"
+  - text: Bodega
+  - button "Salir"
+- banner:
+  - heading "Tablero" [level=1]
+- main:
+  - heading "Por pagar (0)" [level=3]
+  - heading "Pagados (0)" [level=3]
+  - heading "Empacando (0)" [level=3]
+  - heading "En camino (0)" [level=3]
+  - heading "Entregados (1)" [level=3]
+  - text: "Pedido #1 Cliente, 00:44"
+  - paragraph: 1 × Cumandá
+  - text: $12.50
+- status: Pedido actualizado

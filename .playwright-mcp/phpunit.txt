@@ -1,0 +1,13 @@
+PHPUnit 12.5.45 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.28
+Configuration: /home/claude/t/phpunit.xml
+
+.                                                                   1 / 1 (100%)
+
+Time: 00:00.204, Memory: 52.50 MB
+
+Pedido (Tests\Feature\Pedido)
+ ✔ Flujo stock roles y auditoria
+
+OK (1 test, 14 assertions)

@@ -1,0 +1,76 @@
+- navigation:
+  - text: Marcapáginas
+  - link "Dashboard":
+    - /url: "#inicio"
+  - link "Tablero":
+    - /url: "#tablero"
+  - link "Pedidos":
+    - /url: "#pedidos"
+  - link "Inventario":
+    - /url: "#inventario"
+  - link "Ventas":
+    - /url: "#ventas"
+  - link "Auditoría":
+    - /url: "#auditoria"
+  - text: Admin
+  - button "Salir"
+- banner:
+  - heading "Auditoría" [level=1]
+- main:
+  - table:
+    - rowgroup:
+      - row "Fecha Pedido Acción Detalle":
+        - columnheader "Fecha"
+        - columnheader "Pedido"
+        - columnheader "Acción"
+        - columnheader "Detalle"
+      - 'row "10/12/2026, 0:44:05 1 notificacion enviada estado: entregado"':
+        - cell "10/12/2026, 0:44:05"
+        - cell "1"
+        - cell "notificacion enviada"
+        - 'cell "estado: entregado"'
+      - 'row "10/12/2026, 0:44:05 1 cambio estado de: enviado, a: entregado"':
+        - cell "10/12/2026, 0:44:05"
+        - cell "1"
+        - cell "cambio estado"
+        - 'cell "de: enviado, a: entregado"'
+      - 'row "10/12/2026, 0:44:04 1 notificacion enviada estado: enviado"':
+        - cell "10/12/2026, 0:44:04"
+        - cell "1"
+        - cell "notificacion enviada"
+        - 'cell "estado: enviado"'
+      - 'row "10/12/2026, 0:44:04 1 cambio estado de: preparando, a: enviado"':
+        - cell "10/12/2026, 0:44:04"
+        - cell "1"
+        - cell "cambio estado"
+        - 'cell "de: preparando, a: enviado"'
+      - 'row "10/12/2026, 0:44:03 1 notificacion enviada estado: preparando"':
+        - cell "10/12/2026, 0:44:03"
+        - cell "1"
+        - cell "notificacion enviada"
+        - 'cell "estado: preparando"'
+      - 'row "10/12/2026, 0:44:03 1 cambio estado de: pagado, a: preparando"':
+        - cell "10/12/2026, 0:44:03"
+        - cell "1"
+        - cell "cambio estado"
+        - 'cell "de: pagado, a: preparando"'
+      - 'row "10/12/2026, 0:44:01 1 notificacion enviada estado: pagado"':
+        - cell "10/12/2026, 0:44:01"
+        - cell "1"
+        - cell "notificacion enviada"
+        - 'cell "estado: pagado"'
+      - 'row "10/12/2026, 0:44:01 1 cambio estado de: pendiente, a: pagado"':
+        - cell "10/12/2026, 0:44:01"
+        - cell "1"
+        - cell "cambio estado"
+        - 'cell "de: pendiente, a: pagado"'
+      - 'row "10/12/2026, 0:44:00 1 notificacion enviada estado: pendiente"':
+        - cell "10/12/2026, 0:44:00"
+        - cell "1"
+        - cell "notificacion enviada"
+        - 'cell "estado: pendiente"'
+      - 'row "10/12/2026, 0:44:00 1 creado total: 12.5"':
+        - cell "10/12/2026, 0:44:00"
+        - cell "1"
+        - cell "creado"
+        - 'cell "total: 12.5"'

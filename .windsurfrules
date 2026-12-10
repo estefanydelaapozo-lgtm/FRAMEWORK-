@@ -1,0 +1,6 @@
+# Reglas del proyecto: libreria
+
+- Laravel 13, PHP 8.4, PostgreSQL 16, todo dentro de Docker.
+- El código vive en `src/`.
+- Los requisitos están en `requerimientos.md`.
+- El panel usa HTML y CSS propios en `resources/views/panel.blade.php` y consume la API.
